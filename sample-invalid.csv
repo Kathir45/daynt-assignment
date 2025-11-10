@@ -1,0 +1,7 @@
+date,person,miles
+2024-01-01,John Smith,5.2
+invalid-date,Jane Doe,3.5
+2024-01-02,,6.0
+2024-01-03,Mike Johnson,-5
+2024-01-04,Sarah Lee,not-a-number
+2024-01-05,Tom Brown,1500
